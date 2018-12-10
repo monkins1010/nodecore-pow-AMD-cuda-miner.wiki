@@ -4,4 +4,4 @@
 
 # Mining
 
-* CUDA Miner [Click here to get started Mining on Windows (Nvidia)](https://github.com/monkins1010/AMDVerusCoin/wiki/Cuda-Mining)
+* CUDA Miner [Click here to get started Mining on Windows (Nvidia)](https://github.com/monkins1010/nodecore-pow-AMD-cuda-miner/wiki/Cuda-Mining)
